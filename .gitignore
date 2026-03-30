@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+dist/
+*.egg-info/
+.eggs/
+
+# uv — DO NOT ignore uv.lock; it must be committed for reproducible Docker builds
+.python-version
+
+# Environment — never commit secrets
+.env
+
+# SQLite data directory
+data/*.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Docker build artefacts
+*.tar

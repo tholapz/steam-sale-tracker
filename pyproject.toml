@@ -1,0 +1,35 @@
+[project]
+name = "steam-sale-tracker"
+version = "0.1.0"
+description = "Tracks Steam wishlist prices and sends Telegram alerts when games hit historical lows"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "apscheduler>=3.10.4",
+    "httpx>=0.27.0",
+    "pydantic-settings>=2.3.0",
+]
+
+[project.scripts]
+steam-sale-tracker = "steam_sale_tracker.main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/steam_sale_tracker"]
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=8.2.0",
+    "pytest-asyncio>=0.23.7",
+    "ruff>=0.4.0",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]
