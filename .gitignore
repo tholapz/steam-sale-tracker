@@ -27,3 +27,5 @@ data/*.db
 
 # Docker build artefacts
 *.tar
+
+*.log
