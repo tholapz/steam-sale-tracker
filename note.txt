@@ -1,0 +1,8 @@
+- docker image build from github actions successful with caveat: 
+    1. tag is :sha-f627f0f instead of :latest
+    2. auto deploy via ssh doesn't work
+    3. manual deploy requires specifying registry host name (ghcr.io/tholapz/steam-sale-tracker:sha-f627f0f)
+
+- manual deploy also failed due to all the secrets not being provision from github
+- need to find a better way to close the feedback loop back to claude code when CI/CD fails. manually copying logs doesn't cut it.
+- cloudflare tunnel still not working. which is to be expected since the deploy fails.
